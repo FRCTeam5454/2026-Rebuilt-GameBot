@@ -38,6 +38,11 @@ import frc.robot.subsystems.shooter.NewShooterSubsystem;
 import frc.robot.utilities.Limelight;
 import frc.robot.utilities.LimelightHelpers;
 import frc.robot.autos.BLineAuto_DoubleSweepTrenchIO;
+import edu.wpi.first.math.Pair;
+import org.littletonrobotics.junction.Logger;
+
+import frc.robot.lib.BLine.BLineField;
+import frc.robot.lib.BLine.FollowPath;
 import frc.robot.utilities.CANdleLib.LEDColor;
 import frc.robot.utilities.CANdleLib.LEDStrip;
 import frc.robot.utilities.CANdleLib;
@@ -143,6 +148,8 @@ public class RobotContainer {
 
 
         //Autos
+
+  
   
   private Command buildBLineDoubleSweepTrenchIO(){
     return BLineAuto_DoubleSweepTrenchIO.build(
@@ -661,37 +668,6 @@ Command pathfindingCommand = AutoBuilder.pathfindToPose(
         targetPose,
         constraints,
         0.0 // Goal end velocity in meters/sec
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
- 
         );
 return pathfindingCommand;
 }
